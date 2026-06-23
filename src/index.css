@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Overpass:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Overpass", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --color-brand: #D22B75;
+  --color-brand-light: #FDF2F7;
+  --color-brand-dark: #B01E5D;
+  --color-neutral-dark: #1F1F1F;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: #FAFAFA;
+  color: #1F1F1F;
+}
+
+/* Estilo para placeholders de fotos do e-commerce */
+.eco-placeholder {
+  position: relative;
+  overflow: hidden;
+  background-image: repeating-linear-gradient(
+    45deg,
+    #f3f4f6,
+    #f3f4f6 10px,
+    #fafafa 10px,
+    #fafafa 20px
+  );
+  border: 2px dashed #e5e7eb;
+}
+
+/* Transições elegantes */
+.transition-smooth {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+

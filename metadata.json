@@ -1,0 +1,8 @@
+{
+  "name": "Duas Irmãs - E-Commerce",
+  "description": "Página inicial de e-commerce premium para a boutique Duas Irmãs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
